@@ -1,0 +1,15 @@
+com\mycompany\lab3\controllers\MainController.class
+com\mycompany\lab3\utils\CurrencyFormat.class
+com\mycompany\lab3\controllers\MenuController.class
+com\mycompany\lab3\utils\Validator.class
+com\mycompany\lab3\controllers\DeveloperController.class
+com\mycompany\lab3\views\DeveloperView.class
+com\mycompany\lab3\controllers\FileController.class
+com\mycompany\lab3\views\MainMenuView.class
+com\mycompany\lab3\LAB3.class
+com\mycompany\lab3\controllers\ProjectController.class
+com\mycompany\lab3\utils\DateFormat.class
+com\mycompany\lab3\model\Developer.class
+com\mycompany\lab3\controllers\DeveloperController$1.class
+com\mycompany\lab3\model\Project.class
+com\mycompany\lab3\views\ProjectView.class
